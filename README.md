@@ -1,15 +1,15 @@
 # Hi, I'm Hanna 👩‍💻 Data Analyst
 
-Junior Data Analyst who turns raw data into clear answers for the business: cleaning and checking the data, analysing it with SQL, building dashboards in Power BI, and ending every project with findings and recommendations.
+Junior Data Analyst who turns raw data into clear answers for the business: cleaning and checking the data, analysing it with SQL, building dashboards in Power BI and Tableau, and ending every project with findings and recommendations.
 
 [LinkedIn](https://www.linkedin.com/in/hanna-karasova)
 
 ## 🛠️ Skills
 
-- **SQL:** PostgreSQL, SQLite · CTEs, JOINs, window functions, aggregations, data-quality checks
-- **BI & Visualization:** Power BI · dashboards, filters and slicers, custom tooltips, drill-through
-- **Data Modeling:** star schema, DAX measures and calculated columns, Power Query
-- **Data Cleaning & Analysis:** Google Sheets formulas, outlier detection (IQR), cohort and retention analysis
+- **SQL:** PostgreSQL, SQLite · CTEs, JOINs, window functions (`LAG`, `LEAD`), aggregations, data-quality checks
+- **BI & Visualization:** Power BI, Tableau · dashboards, filters and slicers, parameters, custom tooltips, drill-through
+- **Data Modeling:** star schema, DAX measures and calculated columns, Power Query, Tableau calculated fields and table calculations
+- **Data Cleaning & Analysis:** Google Sheets formulas, outlier detection (IQR), cohort and retention analysis, revenue metrics (MRR, ARPPU, churn, LTV)
 - **Python:** pandas (data checks and cross-validation)
 - **Tools:** Google Sheets, Excel, DBeaver, Git / GitHub
 
@@ -21,6 +21,15 @@ End-to-end analysis of employee pay data for an HR Director: cleaning messy data
 **Tools:** Google Sheets · SQL (SQLite) · Power BI · DAX · Python (pandas)
 
 [View Project →](https://github.com/hanna-karasova/hr-compensation-analysis-powerbi-dashboard)
+
+---
+
+### 💰 Games Payments Analytics: Revenue Metrics Dashboard (SQL + Tableau)
+End-to-end revenue analysis of a mobile game for product managers: a PostgreSQL query that builds a user × month table, 13 revenue metrics, and a four-page Tableau Public dashboard with filters and revenue and paid-user change-factor charts. Showed that MRR grew 5.7x and then stalled (net change −$919 in November, +$15 in December), because churn of 34–36% and shrinking payments offset new and returning users.
+
+**Tools:** PostgreSQL · SQL · DBeaver · Tableau Public
+
+[View Project →](https://github.com/hanna-karasova/games-payments-analytics-tableau) · [Live dashboard →](https://public.tableau.com/views/Final_project_17924557597330/SaaSBusinessAnalytics?:language=en-GB&:display_count=n&:origin=viz_share_link)
 
 ---
 
