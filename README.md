@@ -62,4 +62,4 @@ Interactive Power BI dashboard analysing academic performance across students, c
 
 ## 🎯 Currently
 
-Looking for a **Junior Data Analyst** opportunity where I can apply my analytical skills, keep growing professionally, and contribute to data-jobs-driven decision-making.
+Looking for a **Junior Data Analyst** opportunity where I can apply my analytical skills, keep growing professionally, and contribute to data-driven decision-making.
